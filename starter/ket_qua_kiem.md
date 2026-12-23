@@ -2,7 +2,7 @@
 
 Họ tên: Phạm Nhật Anh
 Lớp: HNKS26CNTT3
-Trình duyệt và phiên bản (chrome://version hoặc edge://version): chrome://version
+Trình duyệt và phiên bản (chrome://version hoặc edge://version): chrome://139.0.7258.154
 
 | Việc kiểm | Kết quả bạn thấy |
 |---|---|
@@ -15,5 +15,5 @@ Trình duyệt và phiên bản (chrome://version hoặc edge://version): chrome
 | Nhãn khi tạm tắt `position: relative` của `.product-card`: nhãn chạy tới đâu | nhãn chạy tới hết |
 | Cuộn xuống đèn S3 ở 390 px: phần đầu trang ở đâu, có thẻ nào đè lên không | không có |
 | Tương phản chữ nhãn "SALE 30%" và chữ giá bán (tỷ lệ DevTools ghi) | 6,57 : 1 |
-| Rendered Fonts của tên đèn K1 và của câu mô tả (tên phông) | 'Noto Sans', Arial, sans-serif |
-| Chế độ thiết bị 390 px và bề rộng 1280 px: có phải cuộn ngang không | có |
+| Rendered Fonts của tên đèn K1 và của câu mô tả (tên phông) | tên đèn K1: Quicksand; câu mô tả: Noto Sans |
+| Chế độ thiết bị 390 px và bề rộng 1280 px: có phải cuộn ngang không | 390 px: không; 1280 px: không |
